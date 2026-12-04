@@ -107,6 +107,28 @@ Besides the E2E suites, the SUT has its own **component tests** (unit/integratio
 | Test layers | UI/system only (courses, forum, links, REST operations, chat and video sessions) | API + UI | API + UI (login, register, profile, image analysis) |
 | CI workflow | `ci.yml` | `ci.yml` | `ci-cd.yml` (also publishes docs and the Android APK) |
 
+
+
+
+## Cite us
+
+If you use this benchmark, please cite it as below (the same metadata is in [`CITATION.cff`](CITATION.cff)):
+
+> Augusto, C., et al. (TODO: year). *TODO: article title*. TODO: journal, TODO: volume(TODO: issue), TODO: pages. https://doi.org/TODO
+
+```bibtex
+@article{TODO_AugustoE2EBenchmark,
+  author  = {Augusto, Cristian and TODO},
+  title   = {TODO},
+  journal = {TODO},
+  year    = {TODO},
+  volume  = {TODO},
+  number  = {TODO},
+  pages   = {TODO},
+  doi     = {TODO}
+}
+```
+
 ---
 
 <p align="center">
