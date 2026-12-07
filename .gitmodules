@@ -7,3 +7,6 @@
 [submodule "giise2ebench-st-devorapp"]
 	path = giise2ebench-st-devorapp
 	url = https://github.com/augustocristian/giise2ebench-st-devorapp
+[submodule "giise2ebench-st-emaapp"]
+	path = giise2ebench-st-emaapp
+	url = https://github.com/augustocristian/giise2ebench-st-emaapp
